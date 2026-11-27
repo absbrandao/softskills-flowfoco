@@ -138,6 +138,17 @@ label strong{color:var(--title)}
 @media(prefers-reduced-motion:no-preference){.desafio{animation:swap .25s ease both}@keyframes swap{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:none}}}
 @media(max-width:650px){.result{padding:20px 18px}.desafio dl{grid-template-columns:1fr}.desafio dd{border-top:0;padding-top:0}.desafio dt{padding-bottom:2px}}
 
+/* treinamento */
+.facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin:28px 0;padding:20px 0;border-top:1px solid var(--card-line);border-bottom:1px solid var(--card-line)}
+.facts dt{color:var(--muted);font-size:.72rem;font-weight:700;letter-spacing:.15em;text-transform:uppercase}
+.facts dd{margin:4px 0 0;color:var(--title);font-weight:500}
+#treinamento .btn{margin-top:4px}
+#treinamento .small{margin-top:12px}
+@media(max-width:760px){.facts{grid-template-columns:repeat(2,minmax(0,1fr))}}
+/* menu numa linha só no celular: logo menor e, em telas estreitas, sem "Explorar" (o botão da capa já leva à seção 01) */
+@media(max-width:650px){.wordmark img{height:22px}}
+@media(max-width:420px){nav .links a[href="#universo"]{display:none}nav .links a:first-of-type{margin-left:0}}
+
 footer{max-width:1080px;margin:auto;padding:30px 22px;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;color:var(--muted);font-size:.88rem}
 footer a{color:var(--body);text-decoration:none}
 footer a:hover{color:var(--teal)}
@@ -148,7 +159,7 @@ footer a:hover{color:var(--teal)}
 </style>
 </head>
 <body>
-<header><nav aria-label="Principal"><a class="wordmark" href="#topo"><img src="logo-flow.png" alt="Flow Foco" width="121" height="28"></a><div class="links"><a href="#universo">Explorar</a><a href="#cha">CHAVE</a><a href="#pratica">Praticar</a></div></nav></header>
+<header><nav aria-label="Principal"><a class="wordmark" href="#topo"><img src="logo-flow.png" alt="Flow Foco" width="121" height="28"></a><div class="links"><a href="#universo">Explorar</a><a href="#cha">CHAVE</a><a href="#pratica">Praticar</a><a href="#treinamento">Treinamento</a></div></nav></header>
 <main>
 <section class="hero" id="topo">
   <span class="kicker">Uma conversa sobre competências</span>
@@ -221,6 +232,26 @@ footer a:hover{color:var(--teal)}
   <div class="card result" id="resultado" aria-live="polite"><p>Selecione uma competência. Cada desafio de desenvolvimento reúne quatro elementos: desafio, aplicação, reflexão e evidências.</p></div>
   <button type="button" class="secondary" id="copiar">Copiar meu desafio</button>
   <p class="small" id="copiado" aria-live="polite"></p>
+</section>
+
+<section id="treinamento">
+  <span class="kicker">04 · Treinamento</span>
+  <h2>Conheça e adquira o Treinamento Descomplicando Soft Skills</h2>
+  <p>Para aprofundar o que você explorou aqui. O treinamento é voltado a profissionais de tecnologia que querem ir além do domínio técnico e trabalha comunicação assertiva, gestão de conflitos, negociação, inteligência emocional e tomada de decisão.</p>
+  <div class="grid">
+    <div class="card"><span class="tag">Módulo</span><h3>Feedback</h3><p>O que é e o que não é feedback, desmistificando as falácias mais comuns.</p></div>
+    <div class="card"><span class="tag">Módulo</span><h3>Como se tornar insubstituível no trabalho</h3><p>Comunicação eficaz, autonomia e resolução de problemas.</p></div>
+    <div class="card"><span class="tag">Módulo</span><h3>Perfis comportamentais e relacionamento interpessoal</h3><p>Origem e aplicação do modelo DISC nas relações de trabalho.</p></div>
+    <div class="card"><span class="tag">Módulo</span><h3>A arte de tomar decisões</h3><p>Processo de decisão, Lei de Hick, prós e contras, discordar e se comprometer.</p></div>
+  </div>
+  <dl class="facts">
+    <div><dt>Carga horária</dt><dd>Mais de 17 horas</dd></div>
+    <div><dt>Formato</dt><dd>Aulas gravadas e ao vivo</dd></div>
+    <div><dt>Acesso</dt><dd>36 meses, início imediato</dd></div>
+    <div><dt>Instrutores</dt><dd>André Brandão e Yuri Ramos</dd></div>
+  </dl>
+  <a class="btn" href="https://linuxtips.io/treinamento/descomplicando-soft-skills/" target="_blank" rel="noopener">Conhecer e adquirir o <span style="white-space:nowrap">treinamento ↗</span></a>
+  <p class="small">Inscrição e pagamento na plataforma LINUXtips.</p>
 </section>
 </main>
 <footer>
