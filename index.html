@@ -122,6 +122,20 @@ label strong{color:var(--title)}
 .result{margin-top:18px;min-height:110px}
 .small{font-size:.85rem;color:var(--muted)}
 .result .small{margin-top:10px}
+/* desafio de desenvolvimento: quatro elementos em lista de definição, sem containers extras */
+.desafio h3{margin-bottom:16px}
+.desafio dl{margin:0;display:grid;grid-template-columns:140px minmax(0,1fr);column-gap:24px}
+.desafio dt,.desafio dd{padding:14px 0;border-top:1px solid var(--card-line)}
+.desafio dt{color:var(--teal);font-size:.72rem;font-weight:700;letter-spacing:.15em;text-transform:uppercase;line-height:2.1}
+.desafio dd{margin:0;color:var(--body)}
+.desafio dd.lead-item{color:var(--title);font-weight:500}
+.desafio dd p{margin:0;max-width:none}
+.desafio dd p+p{margin-top:6px}
+.desafio .orient{margin:4px 0 0;padding-top:16px;border-top:1px solid var(--card-line);color:var(--title);max-width:none}
+.desafio .orient b{color:var(--teal);font-weight:600}
+.desafio .small{margin:10px 0 0;max-width:none}
+@media(prefers-reduced-motion:no-preference){.desafio{animation:swap .25s ease both}@keyframes swap{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:none}}}
+@media(max-width:650px){.result{padding:20px 18px}.desafio dl{grid-template-columns:1fr}.desafio dd{border-top:0;padding-top:0}.desafio dt{padding-bottom:2px}}
 
 footer{max-width:1080px;margin:auto;padding:30px 22px;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;color:var(--muted);font-size:.88rem}
 footer a{color:var(--body);text-decoration:none}
@@ -145,14 +159,16 @@ footer a:hover{color:var(--teal)}
 <section id="universo">
   <span class="kicker">01 · O que são?</span>
   <h2>Muito além das habilidades sociais.</h2>
-  <p>Explore alguns exemplos de competências que aparecem todos os dias em tecnologia, operações e negócios.</p>
+  <p>Soft skills influenciam a maneira como pensamos, decidimos, agimos, nos adaptamos e nos relacionamos. Alguns exemplos de Soft Skills: </p>
   <div class="grid">
-    <div class="card"><span class="tag">Pensar</span><h3>Pensamento crítico e criatividade</h3><p>Questionar premissas, buscar evidências e encontrar alternativas.</p></div>
-    <div class="card"><span class="tag">Resolver</span><h3>Resolução de problemas</h3><p>Investigar causas antes de sair alterando configurações em produção.</p></div>
-    <div class="card"><span class="tag">Organizar</span><h3>Produtividade e priorização</h3><p>Reduzir tarefas simultâneas e decidir o que realmente importa.</p></div>
-    <div class="card"><span class="tag">Conectar</span><h3>Comunicação e colaboração</h3><p>Compartilhar riscos, alinhar expectativas e evitar ruídos entre equipes.</p></div>
+    <div class="card"><span class="tag">Pensar</span><h3>Pensamento crítico e criatividade</h3><p>Questionar premissas, avaliar evidências e construir novas alternativas.</p></div>
+    <div class="card"><span class="tag">Resolver</span><h3>Resolução de problemas e pensamento sistêmico</h3><p>Investigar causas, compreender interdependências e avaliar consequências.</p></div>
+    <div class="card"><span class="tag">Organizar</span><h3>Produtividade e priorização</h3><p>Gerenciar demandas, capacidade de execução e prioridades.</p></div>
+    <div class="card"><span class="tag">Decidir</span><h3>Tomada de decisão</h3><p>Avaliar alternativas, riscos, vieses e consequências em cenários de incerteza.</p></div>
+    <div class="card"><span class="tag">Conectar</span><h3>Comunicação e relacionamentos</h3><p>Comunicar com clareza, construir confiança, oferecer feedback e gerenciar conflitos.</p></div>
+    <div class="card"><span class="tag">Adaptar</span><h3>Inteligência emocional e adaptabilidade</h3><p>Regular as próprias reações, revisar modelos mentais e responder às mudanças.</p></div>
   </div>
-  <p class="quote">Dominar uma tecnologia não garante, por si só, que você saiba priorizar, decidir ou comunicar riscos.</p>
+  <p class="quote">Dominar uma tecnologia não garante, por si só, a capacidade de mobilizar esse conhecimento diante dos desafios do mundo real.</p>
 </section>
 
 <section id="cha">
@@ -196,18 +212,13 @@ footer a:hover{color:var(--teal)}
     <li class="step"><span class="badge">3</span>Observar resultados</li>
     <li class="step"><span class="badge">4</span>Ajustar</li>
   </ol>
-  <p>Escolha uma competência e veja um pequeno experimento que você pode testar no trabalho.</p>
+  <p>Escolha uma competência e receba um desafio de desenvolvimento para aplicar em uma situação real do seu trabalho.</p>
   <label for="competencia"><strong>Qual competência você quer desenvolver?</strong></label>
   <div style="margin-top:12px"><select id="competencia">
     <option value="">Escolha uma opção</option>
-    <option value="comunicacao">Comunicação</option>
-    <option value="problemas">Resolução de problemas</option>
-    <option value="priorizacao">Priorização</option>
-    <option value="decisao">Tomada de decisão</option>
-    <option value="criatividade">Criatividade</option>
   </select></div>
-  <div class="card result" id="resultado" aria-live="polite"><p>Selecione uma competência para receber uma ação prática.</p></div>
-  <button type="button" class="secondary" id="copiar">Copiar meu próximo passo</button>
+  <div class="card result" id="resultado" aria-live="polite"><p>Selecione uma competência. Cada desafio de desenvolvimento reúne quatro elementos: desafio, aplicação, reflexão e evidências.</p></div>
+  <button type="button" class="secondary" id="copiar">Copiar meu desafio</button>
   <p class="small" id="copiado" aria-live="polite"></p>
 </section>
 </main>
@@ -327,29 +338,96 @@ document.querySelectorAll('[data-cha]').forEach(b=>b.addEventListener('click',()
   }
 })();
 
-const actions={
-  comunicacao:'Na próxima atualização de status, informe o que aconteceu, o impacto, o próximo passo e quando haverá nova atualização.',
-  problemas:'Antes de propor uma correção, registre duas hipóteses e qual evidência poderia confirmar ou refutar cada uma.',
-  priorizacao:'Escolha as três entregas mais importantes do dia e limite quantas tarefas mantém em andamento.',
-  decisao:'Antes de decidir, registre alternativas, riscos e se a decisão é reversível.',
-  criatividade:'Escolha um processo repetitivo e proponha duas formas diferentes de reduzir esforço ou desperdício.'
-};
+// Desafios de desenvolvimento: fonte única para o seletor, o card e o texto copiado.
+const ELEMENTOS=[['desafio','Desafio'],['aplicacao','Aplicação'],['reflexao','Reflexão'],['evidencias','Evidências']];
+const ORIENTACAO='Escolha uma situação real. Registre sua percepção inicial, aplique o desafio e observe os resultados ao longo das próximas semanas. Utilize as evidências para avaliar sua evolução e ajustar sua abordagem.';
+const PRINCIPIO='Realizar uma atividade não significa, por si só, desenvolver uma competência. As evidências são referências para acompanhar mudanças de comportamento e seus impactos ao longo do tempo, não garantias de evolução.';
+const DESAFIOS=[
+  {id:'comunicacao',nome:'Comunicação assertiva',
+   desafio:'Escolha uma situação recorrente em que falhas de comunicação geram desalinhamento, retrabalho ou conflitos.',
+   aplicacao:'Analise sua comunicação considerando intenção, clareza, contexto, interlocutor e entendimento. Experimente uma abordagem diferente e valide a compreensão da mensagem.',
+   reflexao:['Estou preocupado em transmitir uma informação ou em garantir que ela seja compreendida?','O que estou presumindo que o outro já sabe?'],
+   evidencias:'Redução de ruídos, retrabalho e necessidade de esclarecimentos posteriores.'},
+  {id:'problemas',nome:'Resolução de problemas',
+   desafio:'Investigue um problema recorrente que permanece acontecendo apesar das intervenções anteriores.',
+   aplicacao:'Diferencie fatos, hipóteses, sintomas e possíveis causas. Avalie as soluções já implementadas e formule alternativas que considerem o problema de maneira sistêmica.',
+   reflexao:['Estou resolvendo o problema ou apenas administrando seus sintomas?','Que informações poderiam invalidar minha hipótese?'],
+   evidencias:'Redução da recorrência do problema e maior consistência das soluções implementadas.'},
+  {id:'priorizacao',nome:'Priorização e gestão do tempo',
+   desafio:'Analise uma semana de trabalho em que o volume de demandas supera sua capacidade de execução.',
+   aplicacao:'Avalie suas atividades considerando impacto, urgência, dependências e custo de oportunidade. Identifique o que precisa ser renegociado, delegado, adiado ou eliminado.',
+   reflexao:['Minhas prioridades são determinadas pelo impacto ou pela pressão externa?','O que estou deixando de fazer ao aceitar uma nova demanda?'],
+   evidencias:'Maior previsibilidade das entregas, redução de tarefas simultâneas e melhor alinhamento de expectativas.'},
+  {id:'decisao',nome:'Tomada de decisão',
+   desafio:'Escolha uma decisão relevante que precise ser tomada em um cenário de incerteza.',
+   aplicacao:'Explicite suas premissas, critérios, alternativas, riscos e possíveis vieses. Considere também a reversibilidade da decisão e o custo de não decidir.',
+   reflexao:['Estou buscando a melhor alternativa ou tentando justificar uma preferência que já tenho?','Que evidência me faria mudar de opinião?'],
+   evidencias:'Maior clareza dos critérios utilizados e capacidade de revisar decisões diante de novas informações.'},
+  {id:'criatividade',nome:'Criatividade',
+   desafio:'Escolha um processo, produto ou problema cuja abordagem permanece praticamente inalterada há muito tempo.',
+   aplicacao:'Identifique as premissas que sustentam a solução atual, questione as restrições consideradas imutáveis e desenvolva alternativas antes de avaliar sua viabilidade.',
+   reflexao:['Quais limitações são reais e quais foram simplesmente incorporadas ao meu modelo mental?','Como alguém de outra área abordaria esse problema?'],
+   evidencias:'Alternativas relevantes identificadas, hipóteses testadas e melhorias implementadas.'},
+  {id:'critico',nome:'Pensamento crítico',
+   desafio:'Escolha uma conclusão, recomendação ou crença profissional que você considera verdadeira.',
+   aplicacao:'Investigue as evidências que a sustentam, procure argumentos contrários e diferencie dados, interpretações e opiniões.',
+   reflexao:['Estou avaliando as evidências ou selecionando aquelas que confirmam minha opinião?','Em quais condições minha conclusão estaria equivocada?'],
+   evidencias:'Maior qualidade da argumentação e capacidade de revisar posicionamentos fundamentadamente.'},
+  {id:'sistemico',nome:'Pensamento sistêmico',
+   desafio:'Analise uma situação em que uma melhoria local provocou consequências indesejadas em outra área ou etapa do processo.',
+   aplicacao:'Mapeie interdependências, fluxos, incentivos e consequências diretas e indiretas. Reavalie a solução considerando o sistema como um todo.',
+   reflexao:['Estou otimizando uma parte em detrimento do todo?','Quem absorve os custos da minha decisão?'],
+   evidencias:'Redução de impactos não previstos e decisões mais alinhadas aos resultados coletivos.'},
+  {id:'conflitos',nome:'Gestão de conflitos',
+   desafio:'Identifique uma divergência profissional recorrente que compromete decisões, entregas ou relacionamentos.',
+   aplicacao:'Diferencie posições declaradas de interesses subjacentes. Analise sua abordagem habitual ao conflito e experimente construir alternativas que considerem as necessidades das partes envolvidas.',
+   reflexao:['Estou tentando resolver o conflito ou vencer a discussão?','Qual é minha contribuição para a manutenção desse problema?'],
+   evidencias:'Acordos sustentáveis, redução da recorrência do conflito e preservação da capacidade de colaboração.'},
+  {id:'confianca',nome:'Construção de confiança',
+   desafio:'Identifique uma relação profissional em que existe excesso de controle, pouca autonomia ou baixa previsibilidade.',
+   aplicacao:'Avalie seus comportamentos relacionados à competência, consistência, transparência e cumprimento de compromissos. Escolha uma mudança concreta para fortalecer essa relação.',
+   reflexao:['Quais dos meus comportamentos fortalecem ou enfraquecem a confiança?','Estou exigindo uma confiança que ainda não construí?'],
+   evidencias:'Maior autonomia, transparência nas interações e redução da necessidade de controles redundantes.'},
+  {id:'feedback',nome:'Feedback',
+   desafio:'Identifique um comportamento relevante sobre o qual você tem evitado oferecer ou solicitar feedback.',
+   aplicacao:'Conduza uma conversa fundamentada em comportamentos observáveis, contexto e impacto. Explore a perspectiva do interlocutor e estabeleça possibilidades de desenvolvimento.',
+   reflexao:['Estou descrevendo um comportamento ou julgando uma pessoa?','Quando recebo feedback, procuro compreender ou justificar minhas ações?'],
+   evidencias:'Mudanças comportamentais observáveis e acompanhamento dos compromissos estabelecidos.'},
+  {id:'emocional',nome:'Inteligência emocional',
+   desafio:'Identifique situações profissionais em que suas reações emocionais comprometem a qualidade das suas decisões ou interações.',
+   aplicacao:'Observe os gatilhos, as interpretações que você faz da situação e suas respostas habituais. Experimente respostas alternativas sem ignorar a emoção envolvida.',
+   reflexao:['Estou reagindo ao acontecimento ou à interpretação que fiz dele?','Minha resposta contribui para o resultado que desejo alcançar?'],
+   evidencias:'Maior capacidade de autorregulação e redução de respostas impulsivas ou defensivas.'},
+  {id:'adaptabilidade',nome:'Adaptabilidade',
+   desafio:'Identifique uma mudança profissional diante da qual você apresenta resistência ou dificuldade de adaptação.',
+   aplicacao:'Diferencie o que está sob seu controle, sua influência e fora do seu alcance. Identifique quais conhecimentos, comportamentos ou modelos mentais precisam ser revistos e experimente novas abordagens.',
+   reflexao:['Minha resistência está fundamentada em riscos reais ou na preferência pelo conhecido?','O que preciso aprender, desaprender ou reaprender?'],
+   evidencias:'Maior capacidade de atuar produtivamente diante de mudanças e incorporar novas formas de trabalho.'}
+];
 const sel=document.getElementById('competencia'),res=document.getElementById('resultado'),msg=document.getElementById('copiado');
-let current='';
+const VAZIO=res.innerHTML;
+DESAFIOS.forEach(d=>sel.add(new Option(d.nome,d.id)));
+const linhas=v=>[].concat(v);
+let current=null;
+function renderDesafio(d){
+  const itens=ELEMENTOS.map(([k,rot],i)=>
+    '<dt>'+rot+'</dt><dd'+(i===0?' class="lead-item"':'')+'>'+linhas(d[k]).map(t=>'<p>'+t+'</p>').join('')+'</dd>').join('');
+  return '<div class="desafio"><span class="tag" style="color:var(--teal)">'+d.nome+'</span><h3>Seu desafio de desenvolvimento</h3>'+
+    '<dl>'+itens+'</dl><p class="orient"><b>Como aplicar.</b> '+ORIENTACAO+'</p><p class="small">'+PRINCIPIO+'</p></div>';
+}
+function textoDesafio(d){
+  return ['Competência: '+d.nome,'',...ELEMENTOS.map(([k,rot])=>rot+': '+linhas(d[k]).join(' ')),'','Como aplicar: '+ORIENTACAO].join('\n');
+}
 sel.addEventListener('change',e=>{
-  const action=actions[e.target.value];
-  const name=e.target.selectedOptions[0].text;
-  current=action?'Competência: '+name+'\nMeu experimento: '+action+'\nDepois: observar o resultado e ajustar a abordagem.':'';
-  res.innerHTML=action
-    ?'<span class="tag" style="color:var(--teal)">'+name+'</span><h3>Seu experimento</h3><p>'+action+'</p><p class="small">Depois, observe o resultado e ajuste a abordagem.</p>'
-    :'<p>Selecione uma competência para receber uma ação prática.</p>';
-  res.classList.toggle('highlight',!!action);
+  current=DESAFIOS.find(d=>d.id===e.target.value)||null;
+  res.innerHTML=current?renderDesafio(current):VAZIO;
+  res.classList.toggle('highlight',!!current);
   msg.textContent='';
 });
 document.getElementById('copiar').addEventListener('click',async()=>{
   if(!current){msg.textContent='Escolha uma competência primeiro.';return}
-  try{await navigator.clipboard.writeText(current);msg.textContent='Próximo passo copiado.'}
-  catch{msg.textContent='Selecione e copie o texto do experimento acima.'}
+  try{await navigator.clipboard.writeText(textoDesafio(current));msg.textContent='Desafio copiado.'}
+  catch{msg.textContent='Não foi possível copiar automaticamente. Selecione e copie o texto do desafio acima.'}
 });
 </script>
 </body>
