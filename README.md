@@ -1,33 +1,50 @@
-# Descomplicando Soft Skills · Flow Foco
+# Descomplicando Soft Skills
 
-Microsite publicado em https://softskills.flowfoco.com.br (GitHub Pages).
+Microsite da **Flow Foco Consultoria** sobre desenvolvimento de competências comportamentais para profissionais de tecnologia, operações e liderança.
 
-## Arquivos
+**Produção:** https://softskills.flowfoco.com.br
 
-- `index.html`: a página inteira (HTML, CSS e JavaScript num só arquivo; fontes Poppins e Anton vêm do Google Fonts).
-- `og.png`: imagem de prévia (1200×630) usada no WhatsApp, LinkedIn etc.
-- `CNAME`: diz ao GitHub Pages qual domínio atende este site. Não apague.
+## Proposta
 
-## Publicar no GitHub Pages
+A página conduz o visitante por três movimentos:
 
-1. Crie um repositório (ex.: `softskills-flowfoco`) e envie estes arquivos para a branch `main`
-   (no site: **Add file → Upload files**).
-2. Em **Settings → Pages**: *Source* = **Deploy from a branch**, branch **main**, pasta **/ (root)**.
-3. Em **Custom domain**, confirme `softskills.flowfoco.com.br`.
+1. **O que são:** amplia a noção de soft skills para além das habilidades sociais, com seis agrupamentos didáticos (pensar, resolver, organizar, decidir, conectar, adaptar).
+2. **Como funciona uma competência:** apresenta o modelo **CHAVE** (Conhecimento, Habilidades, Atitude, Valores e Experiência) como um sistema interdependente, e não como uma soma de atributos.
+3. **Como desenvolver:** oferece 12 desafios de desenvolvimento estruturados em *desafio*, *aplicação*, *reflexão* e *evidências*.
 
-## DNS (no provedor do domínio flowfoco.com.br)
+O princípio metodológico que orienta a experiência: realizar uma atividade não equivale a desenvolver uma competência. A evolução é inferida a partir de evidências de mudança comportamental ao longo do tempo. Por isso o site não usa pontuação, gamificação nem percentuais de progresso.
 
-| Tipo  | Nome        | Valor                   |
-|-------|-------------|-------------------------|
-| CNAME | `softskills`| `SEU-USUARIO.github.io` |
+## Arquitetura
 
-Troque `SEU-USUARIO` pelo usuário ou organização dona do repositório (sem o nome do repositório).
-Depois que o GitHub mostrar o domínio como verificado, marque **Enforce HTTPS**.
+Site estático em arquivo único, sem build, sem framework e sem dependências de runtime.
 
-Recomendado: verifique o domínio `flowfoco.com.br` em **Settings da conta → Pages → Add a domain**
-(um registro TXT). Isso impede que outra conta do GitHub use subdomínios seus.
+| Arquivo | Função |
+|---|---|
+| `index.html` | Marcação, estilos e scripts da página |
+| `og.png` | Imagem Open Graph (1200×630) |
+| `CNAME` | Domínio customizado do GitHub Pages |
 
-## Atualizar a página
+**Destaques de implementação**
 
-Edite o `index.html` (ou envie a nova versão por upload) e faça commit na `main`.
-O GitHub publica sozinho em cerca de um minuto.
+- **Modelo CHAVE em SVG:** pentágono renderizado e animado com `requestAnimationFrame`. O deslocamento de um vértice se propaga aos demais por distância no ciclo (vizinhos ≈ 45%, opostos ≈ 22%), com defasagem temporal e interpolação *ease-in-out*. O modelo é sincronizado com os controles da seção.
+- **Conteúdo orientado a dados:** os desafios vivem em uma única estrutura (`DESAFIOS`), que alimenta o seletor, a renderização e o texto exportado para a área de transferência.
+- **Acessibilidade:** controles nativos com `aria-pressed` e `aria-live`, foco visível, navegação por teclado e respeito a `prefers-reduced-motion` (sem autoplay nem transições para quem solicita menos movimento).
+- **Responsividade:** layouts em CSS Grid com pontos de quebra em 900 px e 650 px, testados de 375 px a 1280 px.
+- **Identidade visual:** tokens em CSS custom properties, seguindo o padrão Flow Foco (fundo `#1E2228`, destaque `#1DD3B0`, Poppins e Anton via Google Fonts).
+
+## Desenvolvimento local
+
+```bash
+python -m http.server 8000
+# http://localhost:8000
+```
+
+Para editar o conteúdo dos desafios, altere o array `DESAFIOS` em `index.html`. Cada item segue o contrato `{ id, nome, desafio, aplicacao, reflexao[], evidencias }`.
+
+## Deploy
+
+Publicação contínua via **GitHub Pages** a partir da branch `main` (raiz do repositório), com domínio customizado definido em `CNAME`. Todo push para `main` publica em produção.
+
+## Licença
+
+© Flow Foco Consultoria. Todos os direitos reservados. Conteúdo e metodologia não podem ser reproduzidos sem autorização.
