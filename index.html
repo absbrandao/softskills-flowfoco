@@ -1,0 +1,356 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Descomplicando Soft Skills | Flow Foco</title>
+<meta name="description" content="Soft skills vão além de se relacionar: é como pensamos, aprendemos, priorizamos, decidimos e agimos. Explore o modelo CHAVE e escolha um experimento prático para o seu trabalho.">
+<meta name="theme-color" content="#1E2228">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:site_name" content="Flow Foco">
+<meta property="og:title" content="Descomplicando Soft Skills | Flow Foco">
+<meta property="og:description" content="Conhecimento, habilidades, atitude, valores e experiência: entenda como uma competência funciona e leve um experimento prático para o trabalho.">
+<meta property="og:url" content="https://softskills.flowfoco.com.br/">
+<meta property="og:image" content="https://softskills.flowfoco.com.br/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Pentágono do modelo CHAVE: Conhecimento, Habilidades, Atitude, Valores e Experiência, ligados entre si.">
+<link rel="canonical" href="https://softskills.flowfoco.com.br/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://softskills.flowfoco.com.br/og.png">
+<meta name="twitter:title" content="Descomplicando Soft Skills | Flow Foco">
+<meta name="twitter:description" content="Conhecimento, habilidades, atitude, valores e experiência: entenda como uma competência funciona e leve um experimento prático para o trabalho.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231E2228'/%3E%3Cpath d='M20 16h26v8H29v8h14v8H29v12h-9z' fill='%231DD3B0'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#1E2228;--glow:#163A3B;--teal:#1DD3B0;--blue:#2F6BFF;
+  --title:#F2F4F5;--body:#B9C3C7;--muted:#8A959B;
+  --card:#262B32;--card-line:#353C45;--card2:#22262C;--card2-line:#5A626A;
+  --radius:14px;
+  --d-c:#1DD3B0;--d-h:#5B9BFF;--d-a:#A78BFA;--d-v:#F2B866;--d-e:#F08BA0;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--body);font:16px/1.65 Poppins,system-ui,-apple-system,"Segoe UI",sans-serif;
+  background-image:radial-gradient(900px 600px at 100% 0,var(--glow) 0,transparent 70%);background-repeat:no-repeat}
+h1,h2,h3{color:var(--title);font-weight:700}
+a{color:var(--teal)}
+
+/* cabeçalho */
+header{position:sticky;top:0;background:#1E2228e6;backdrop-filter:blur(12px);border-bottom:1px solid var(--card-line);z-index:3}
+nav{max-width:1080px;margin:auto;padding:12px 22px;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.wordmark{font-family:Anton,Impact,sans-serif;color:var(--title);font-size:1.35rem;letter-spacing:.06em;text-decoration:none;line-height:1}
+.wordmark span{color:var(--teal)}
+nav .links a{color:var(--body);text-decoration:none;margin-left:18px;font-size:.88rem;font-weight:500}
+nav .links a:hover{color:var(--teal)}
+
+main{max-width:1080px;margin:auto;padding:0 22px}
+section{padding:80px 0;border-bottom:1px solid var(--card-line);scroll-margin-top:64px}
+
+/* rótulo + título com colchete azul */
+.kicker{display:block;color:var(--teal);font-weight:700;letter-spacing:.15em;text-transform:uppercase;font-size:.75rem}
+h2{position:relative;font-size:clamp(1.9rem,4vw,2.7rem);line-height:1.2;letter-spacing:-.01em;margin:10px 0 18px;padding-left:22px}
+h2::before{content:"";position:absolute;left:0;top:.12em;bottom:.12em;width:9px;border:3px solid var(--blue);border-right:0}
+h3{margin:0 0 8px;font-size:1.1rem}
+p{max-width:720px}
+
+/* capa */
+.hero{min-height:72vh;display:flex;flex-direction:column;justify-content:center}
+h1{font-family:Anton,Impact,sans-serif;font-weight:400;text-transform:uppercase;font-size:clamp(3rem,9vw,6.4rem);line-height:1.02;letter-spacing:.01em;margin:18px 0}
+.accent{color:var(--teal)}
+.lead{font-size:clamp(1.08rem,2.3vw,1.35rem)}
+
+/* cards */
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:28px}
+.card{background:var(--card);border:1px solid var(--card-line);border-radius:var(--radius);padding:24px}
+.card p{margin:0}
+.card.highlight{border-color:var(--teal);box-shadow:inset 0 0 0 1px var(--teal)}
+.tag{display:block;color:var(--muted);font-size:.72rem;font-weight:700;letter-spacing:.15em;text-transform:uppercase;margin-bottom:10px}
+.card.highlight .tag{color:var(--teal)}
+
+/* citação */
+.quote{position:relative;max-width:760px;margin:36px 0 0;padding:4px 0 4px 26px;border-left:3px solid var(--teal);color:var(--title);font-size:1.18rem;font-weight:500}
+.quote::before{content:"\201C";position:absolute;left:-8px;top:-34px;font:700 3.4rem/1 Poppins,sans-serif;color:var(--blue)}
+
+/* botões */
+button,.btn{display:inline-block;text-decoration:none;border:1px solid var(--teal);border-radius:12px;background:var(--teal);color:#0E2A27;padding:12px 20px;font:inherit;font-weight:600;cursor:pointer}
+button:hover,.btn:hover{filter:brightness(1.08)}
+button.secondary{background:transparent;color:var(--title);border-color:var(--card2-line);margin-top:16px}
+button.secondary:hover{border-color:var(--teal);color:var(--teal);filter:none}
+button:focus-visible,a:focus-visible,select:focus-visible{outline:3px solid var(--teal);outline-offset:3px}
+
+/* CHA */
+.cha{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;margin-top:28px}
+@media(max-width:900px){.cha button{padding:12px;min-height:0;font-size:.85rem}.cha .letter{font-size:2.3rem}.cha button small{display:none}}
+.cha button{background:var(--card2);border-color:var(--card2-line);color:var(--title);text-align:left;min-height:150px;font-weight:600}
+.cha button small{color:var(--muted);font-weight:400;font-size:.85rem}
+.cha button.active{background:var(--card);border-color:var(--teal);box-shadow:inset 0 0 0 1px var(--teal)}
+.cha button.active small{color:var(--body)}
+.letter{display:block;color:var(--teal);font-family:Anton,Impact,sans-serif;font-weight:400;font-size:3.2rem;line-height:1.15}
+.detail{min-height:130px;margin-top:16px}
+.synthesis{margin-top:16px;color:var(--title)}
+.synthesis b{color:var(--teal)}
+/* pentágono CHAVE (SVG animado) */
+.stage{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:28px;align-items:center;margin-top:20px}
+.stage .detail{margin-top:0}
+.pent{margin:0}
+.pent svg{display:block;width:100%;height:auto;overflow:visible}
+.pent .ghost{fill:none;stroke:var(--card2-line);stroke-width:1.5;stroke-dasharray:6 7;opacity:.7}
+.pent .area{fill:var(--teal);fill-opacity:.08}
+.pent .edge{stroke-width:4;stroke-linecap:round}
+.pent .node{cursor:pointer}
+.pent .ring{fill:var(--bg)}
+.pent .lt{font-family:Anton,Impact,sans-serif;font-size:32px}
+.pent .nm{font:500 21px Poppins,system-ui,sans-serif;fill:var(--title);transition:fill .3s}
+.pent .nm.dim{fill:var(--muted)}
+.pent figcaption{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-top:6px;font-size:.88rem;color:var(--body)}
+#chave-play{margin-top:0;padding:8px 14px;font-size:.85rem}
+@media(max-width:900px){.stage{grid-template-columns:1fr}}
+@media(max-width:650px){.pent .nm{display:none}.pent .lt{font-size:46px}}
+
+/* passos */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:28px 0 34px;padding:0;list-style:none}
+.step{display:flex;align-items:center;gap:12px;padding:14px 16px;background:var(--card);border:1px solid var(--card-line);border-radius:var(--radius);color:var(--title);font-weight:600}
+.badge{flex:none;display:grid;place-items:center;width:34px;height:34px;border-radius:50%;border:1.5px solid var(--teal);color:var(--teal);font-size:.9rem;font-weight:700}
+
+select{background:var(--card);border:1px solid var(--card-line);color:var(--title);padding:14px;border-radius:12px;width:100%;max-width:460px;font:inherit}
+label strong{color:var(--title)}
+.result{margin-top:18px;min-height:110px}
+.small{font-size:.85rem;color:var(--muted)}
+.result .small{margin-top:10px}
+
+footer{max-width:1080px;margin:auto;padding:30px 22px;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;color:var(--muted);font-size:.88rem}
+footer a{color:var(--body);text-decoration:none}
+footer a:hover{color:var(--teal)}
+
+@media(max-width:760px){.steps{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:650px){.grid{grid-template-columns:1fr}.cha{grid-template-columns:repeat(5,minmax(0,1fr));gap:8px}.cha button{padding:10px 4px;text-align:center;font-size:0}.cha .letter{font-size:2rem}section{padding:54px 0}.hero{min-height:60vh}nav .links a{margin-left:10px;font-size:.8rem}.cha button{min-height:0}}
+@media(prefers-reduced-motion:no-preference){.card,.step{animation:rise .55s both}@keyframes rise{from{opacity:.5;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}}
+</style>
+</head>
+<body>
+<header><nav aria-label="Principal"><a class="wordmark" href="#topo">FLOW <span>FOCO</span></a><div class="links"><a href="#universo">Explorar</a><a href="#cha">CHAVE</a><a href="#pratica">Praticar</a></div></nav></header>
+<main>
+<section class="hero" id="topo">
+  <span class="kicker">Uma conversa sobre competências</span>
+  <h1>Descomplicando<br><span class="accent">Soft Skills.</span></h1>
+  <p class="lead">Não é só sobre se relacionar. É também sobre como pensamos, aprendemos, organizamos o trabalho, decidimos e agimos.</p>
+  <div><a class="btn" href="#universo">Começar a explorar ↓</a></div>
+</section>
+
+<section id="universo">
+  <span class="kicker">01 · O que são?</span>
+  <h2>Muito além das habilidades sociais.</h2>
+  <p>Explore alguns exemplos de competências que aparecem todos os dias em tecnologia, operações e negócios.</p>
+  <div class="grid">
+    <div class="card"><span class="tag">Pensar</span><h3>Pensamento crítico e criatividade</h3><p>Questionar premissas, buscar evidências e encontrar alternativas.</p></div>
+    <div class="card"><span class="tag">Resolver</span><h3>Resolução de problemas</h3><p>Investigar causas antes de sair alterando configurações em produção.</p></div>
+    <div class="card"><span class="tag">Organizar</span><h3>Produtividade e priorização</h3><p>Reduzir tarefas simultâneas e decidir o que realmente importa.</p></div>
+    <div class="card"><span class="tag">Conectar</span><h3>Comunicação e colaboração</h3><p>Compartilhar riscos, alinhar expectativas e evitar ruídos entre equipes.</p></div>
+  </div>
+  <p class="quote">Dominar uma tecnologia não garante, por si só, que você saiba priorizar, decidir ou comunicar riscos.</p>
+</section>
+
+<section id="cha">
+  <span class="kicker">02 · Como funciona uma competência?</span>
+  <h2>CHAVE: cinco dimensões, um sistema.</h2>
+  <p>Conhecimento, Habilidades, Atitude, Valores e Experiência. Selecione cada letra para descobrir o papel dela na prática, usando o mesmo exemplo: dar um feedback difícil.</p>
+  <div class="cha">
+    <button type="button" class="active" data-cha="c" aria-pressed="true"><span class="letter">C</span>Conhecimento<br><small>Saber</small></button>
+    <button type="button" data-cha="h" aria-pressed="false"><span class="letter">H</span>Habilidades<br><small>Saber fazer</small></button>
+    <button type="button" data-cha="a" aria-pressed="false"><span class="letter">A</span>Atitude<br><small>Querer fazer</small></button>
+    <button type="button" data-cha="v" aria-pressed="false"><span class="letter">V</span>Valores<br><small>O que orienta</small></button>
+    <button type="button" data-cha="e" aria-pressed="false"><span class="letter">E</span>Experiência<br><small>Aprender fazendo</small></button>
+  </div>
+  <div class="stage">
+    <figure class="pent">
+      <svg id="chave-svg" viewBox="0 0 800 560" role="img" aria-labelledby="chave-svg-t">
+        <title id="chave-svg-t">Pentágono CHAVE: Conhecimento, Habilidades, Atitude, Valores e Experiência ligados entre si. Quando um vértice se move, os outros se ajustam.</title>
+        <defs id="chave-defs"></defs>
+        <polygon class="ghost" id="chave-ghost"></polygon>
+        <polygon class="area" id="chave-area"></polygon>
+        <g id="chave-edges"></g>
+        <g id="chave-nodes"></g>
+      </svg>
+      <figcaption><span id="chave-cap">As cinco dimensões em equilíbrio.</span><button type="button" class="secondary" id="chave-play">Reproduzir animação</button></figcaption>
+    </figure>
+    <div>
+      <div class="card detail" id="cha-detail" aria-live="polite"><h3>Conhecimento — saber</h3><p>Você conhece os princípios e técnicas para oferecer feedback.</p></div>
+      <p class="synthesis">As cinco dimensões se influenciam: <b>quando uma muda, o conjunto sente o impacto.</b> A competência aparece quando elas funcionam juntas, como comportamento.</p>
+    </div>
+  </div>
+  <p class="quote">Uma pessoa pode conhecer as técnicas de feedback e ainda evitar a conversa difícil quando ela precisa acontecer.</p>
+  <p><strong style="color:var(--title)">Provocação:</strong> quantas coisas sabemos que deveríamos fazer, mas não fazemos?</p>
+</section>
+
+<section id="pratica">
+  <span class="kicker">03 · Como desenvolver?</span>
+  <h2>Da intenção ao comportamento observável.</h2>
+  <ol class="steps">
+    <li class="step"><span class="badge">1</span>Identificar</li>
+    <li class="step"><span class="badge">2</span>Praticar</li>
+    <li class="step"><span class="badge">3</span>Observar resultados</li>
+    <li class="step"><span class="badge">4</span>Ajustar</li>
+  </ol>
+  <p>Escolha uma competência e veja um pequeno experimento que você pode testar no trabalho.</p>
+  <label for="competencia"><strong>Qual competência você quer desenvolver?</strong></label>
+  <div style="margin-top:12px"><select id="competencia">
+    <option value="">Escolha uma opção</option>
+    <option value="comunicacao">Comunicação</option>
+    <option value="problemas">Resolução de problemas</option>
+    <option value="priorizacao">Priorização</option>
+    <option value="decisao">Tomada de decisão</option>
+    <option value="criatividade">Criatividade</option>
+  </select></div>
+  <div class="card result" id="resultado" aria-live="polite"><p>Selecione uma competência para receber uma ação prática.</p></div>
+  <button type="button" class="secondary" id="copiar">Copiar meu próximo passo</button>
+  <p class="small" id="copiado" aria-live="polite"></p>
+</section>
+</main>
+<footer>
+  <a class="wordmark" href="#topo">FLOW <span>FOCO</span></a>
+  <span>Descomplicando Soft Skills · <a href="https://www.instagram.com/flow_foco/" target="_blank" rel="noopener">@flow_foco</a></span>
+</footer>
+<script>
+const cha={
+  c:['Conhecimento — saber','Você conhece os princípios e técnicas para oferecer feedback.'],
+  h:['Habilidades — saber fazer','Você consegue estruturar uma conversa clara, específica e respeitosa.'],
+  a:['Atitude — querer fazer','Quando a conversa é necessária, você escolhe tomar a iniciativa de realizá-la.'],
+  v:['Valores — o que orienta','Você acredita que respeito e transparência importam, e isso define como a conversa acontece, mesmo quando seria mais fácil evitá-la.'],
+  e:['Experiência — aprender fazendo','Você já conduziu conversas difíceis, percebeu o que funcionou e o que não funcionou, e ajusta a abordagem a cada nova situação.']
+};
+const detail=document.getElementById('cha-detail');
+document.querySelectorAll('[data-cha]').forEach(b=>b.addEventListener('click',()=>{
+  document.querySelectorAll('[data-cha]').forEach(x=>{x.classList.remove('active');x.setAttribute('aria-pressed','false')});
+  b.classList.add('active');b.setAttribute('aria-pressed','true');
+  const [t,p]=cha[b.dataset.cha];
+  detail.innerHTML='<h3>'+t+'</h3><p>'+p+'</p>';
+  if(window.chaveFocus)chaveFocus(['c','h','a','v','e'].indexOf(b.dataset.cha));
+}));
+
+// Pentágono CHAVE: quando um vértice se move, os vizinhos acompanham ~45% e os opostos ~22%, com leve atraso.
+(function(){
+  const svg=document.getElementById('chave-svg');if(!svg)return;
+  const NS='http://www.w3.org/2000/svg',KEYS=['c','h','a','v','e'],
+        NAMES=['Conhecimento','Habilidades','Atitude','Valores','Experiência'],LETTERS=['C','H','A','V','E'];
+  const CX=400,CY=292,R0=150,ANG=KEYS.map((_,i)=>(-90+72*i)*Math.PI/180);
+  const COEF=[1,.45,.22],LAG=[0,.14,.26];
+  const ring=(d,j)=>{const k=Math.abs(d-j)%5;return Math.min(k,5-k)};
+  const stateOf=(d,x)=>KEYS.map((_,j)=>x*COEF[ring(d,j)]);
+  const ease=x=>x<=0?0:x>=1?1:.5-.5*Math.cos(Math.PI*x);
+  const reduce=matchMedia('(prefers-reduced-motion: reduce)');
+  const pt=(j,d)=>{const r=R0*(1+d);return[CX+r*Math.cos(ANG[j]),CY+r*Math.sin(ANG[j])]};
+  const mk=(n,a,p)=>{const e=document.createElementNS(NS,n);for(const k in a)e.setAttribute(k,a[k]);p.appendChild(e);return e};
+  const area=document.getElementById('chave-area'),cap=document.getElementById('chave-cap'),btn=document.getElementById('chave-play');
+  document.getElementById('chave-ghost').setAttribute('points',KEYS.map((_,j)=>pt(j,0).join(',')).join(' '));
+  const grads=[],edges=[],nodes=[];
+  KEYS.forEach((k,j)=>{
+    const g=mk('linearGradient',{id:'cg'+j,gradientUnits:'userSpaceOnUse'},document.getElementById('chave-defs'));
+    mk('stop',{offset:'0',style:'stop-color:var(--d-'+k+')'},g);
+    mk('stop',{offset:'1',style:'stop-color:var(--d-'+KEYS[(j+1)%5]+')'},g);
+    grads.push(g);edges.push(mk('line',{class:'edge',stroke:'url(#cg'+j+')'},document.getElementById('chave-edges')));
+  });
+  KEYS.forEach((k,j)=>{
+    const g=mk('g',{class:'node'},document.getElementById('chave-nodes'));
+    const n={halo:mk('circle',{style:'fill:var(--d-'+k+')'},g),ring:mk('circle',{class:'ring',r:13},g),
+             dot:mk('circle',{r:9,style:'fill:var(--d-'+k+')'},g),text:mk('text',{},g)};
+    mk('tspan',{class:'lt',style:'fill:var(--d-'+k+')'},n.text).textContent=LETTERS[j];
+    n.name=mk('tspan',{class:'nm',dx:8},n.text);n.name.textContent=NAMES[j];
+    g.addEventListener('click',()=>document.querySelector('[data-cha="'+k+'"]').click());
+    nodes.push(n);
+  });
+
+  let cur=[0,0,0,0,0],emph=[0,0,0,0,0],focusIdx=-1,tween=null,raf=0,last=0,token=0,playing=false;
+  function draw(){
+    const P=cur.map((d,j)=>pt(j,d));
+    area.setAttribute('points',P.map(p=>p.join(',')).join(' '));
+    P.forEach((p,j)=>{
+      const q=P[(j+1)%5],a={x1:p[0],y1:p[1],x2:q[0],y2:q[1]};
+      for(const k in a){edges[j].setAttribute(k,a[k]);grads[j].setAttribute(k,a[k])}
+      const n=nodes[j],e=emph[j];
+      for(const c of[n.halo,n.ring,n.dot]){c.setAttribute('cx',p[0]);c.setAttribute('cy',p[1])}
+      n.halo.setAttribute('r',18+14*e);n.halo.style.opacity=.16+.24*e;
+      const cs=Math.cos(ANG[j]),sn=Math.sin(ANG[j]),off=30+14*e;
+      n.text.setAttribute('x',p[0]+off*cs);
+      n.text.setAttribute('y',p[1]+off*sn+(sn<-.9?-4:sn>.5?26:11));
+      n.text.setAttribute('text-anchor',Math.abs(cs)<.2?'middle':cs>0?'start':'end');
+      n.name.classList.toggle('dim',focusIdx>=0&&focusIdx!==j);
+    });
+  }
+  function tick(now){
+    const dt=Math.min(.05,(now-(last||now))/1000);last=now;
+    if(tween){
+      const u=(now-tween.t0)/tween.dur;
+      cur=tween.from.map((f,j)=>{const p=tween.drv<0?ease(u):ease((u-LAG[ring(tween.drv,j)])/(1-LAG[2]));return f+(tween.to[j]-f)*p});
+      if(u>=1){cur=tween.to.slice();const done=tween.done;tween=null;done()}
+    }
+    let moving=false;
+    emph=emph.map((e,j)=>{const t=j===focusIdx?1:0,n=reduce.matches?t:e+(t-e)*Math.min(1,dt*6);if(Math.abs(t-n)>.005)moving=true;return n});
+    draw();
+    raf=(tween||moving)?requestAnimationFrame(tick):0;if(!raf)last=0;
+  }
+  const kick=()=>{if(!raf)raf=requestAnimationFrame(tick)};
+  function goTo(to,drv,dur){
+    return new Promise(done=>{
+      if(reduce.matches||!dur){cur=to.slice();tween=null;draw();kick();done();return}
+      tween={from:cur.slice(),to,drv,dur,t0:performance.now(),done};kick();
+    });
+  }
+  const wait=ms=>new Promise(r=>setTimeout(r,ms));
+  const SEQ=[[0,.40,'Conhecimento se expande. O conjunto acompanha.'],[2,-.32,'Atitude se retrai. O conjunto sente.'],
+             [3,.38,'Valores se expandem. Tudo se reorganiza.'],[4,-.30,'Experiência se retrai. O sistema se ajusta.']];
+  async function play(){
+    const my=++token;playing=true;btn.textContent='Pausar animação';
+    for(const[d,x,c]of SEQ){
+      focusIdx=d;cap.textContent=c;await goTo(stateOf(d,x),d,1600);if(my!==token)return;
+      await wait(reduce.matches?1800:900);if(my!==token)return;
+    }
+    focusIdx=-1;cap.textContent='De volta ao equilíbrio: cinco dimensões, um sistema.';
+    await goTo([0,0,0,0,0],-1,1400);if(my!==token)return;
+    playing=false;btn.textContent='Reproduzir animação';
+  }
+  function stop(){token++;tween=null;playing=false;btn.textContent='Reproduzir animação'}
+  btn.addEventListener('click',()=>playing?stop():play());
+  window.chaveFocus=j=>{
+    stop();focusIdx=j;cap.textContent=NAMES[j]+' em destaque: as outras dimensões se ajustam.';
+    goTo(stateOf(j,.32),j,900);
+  };
+  draw();
+  // roda a sequência uma vez quando o pentágono aparece na tela (não para quem pede menos movimento)
+  if('IntersectionObserver' in window&&!reduce.matches){
+    const io=new IntersectionObserver(es=>{if(es.some(e=>e.isIntersecting)){io.disconnect();if(!playing&&focusIdx<0)play()}},{threshold:.5});
+    io.observe(svg);
+  }
+})();
+
+const actions={
+  comunicacao:'Na próxima atualização de status, informe o que aconteceu, o impacto, o próximo passo e quando haverá nova atualização.',
+  problemas:'Antes de propor uma correção, registre duas hipóteses e qual evidência poderia confirmar ou refutar cada uma.',
+  priorizacao:'Escolha as três entregas mais importantes do dia e limite quantas tarefas mantém em andamento.',
+  decisao:'Antes de decidir, registre alternativas, riscos e se a decisão é reversível.',
+  criatividade:'Escolha um processo repetitivo e proponha duas formas diferentes de reduzir esforço ou desperdício.'
+};
+const sel=document.getElementById('competencia'),res=document.getElementById('resultado'),msg=document.getElementById('copiado');
+let current='';
+sel.addEventListener('change',e=>{
+  const action=actions[e.target.value];
+  const name=e.target.selectedOptions[0].text;
+  current=action?'Competência: '+name+'\nMeu experimento: '+action+'\nDepois: observar o resultado e ajustar a abordagem.':'';
+  res.innerHTML=action
+    ?'<span class="tag" style="color:var(--teal)">'+name+'</span><h3>Seu experimento</h3><p>'+action+'</p><p class="small">Depois, observe o resultado e ajuste a abordagem.</p>'
+    :'<p>Selecione uma competência para receber uma ação prática.</p>';
+  res.classList.toggle('highlight',!!action);
+  msg.textContent='';
+});
+document.getElementById('copiar').addEventListener('click',async()=>{
+  if(!current){msg.textContent='Escolha uma competência primeiro.';return}
+  try{await navigator.clipboard.writeText(current);msg.textContent='Próximo passo copiado.'}
+  catch{msg.textContent='Selecione e copie o texto do experimento acima.'}
+});
+</script>
+</body>
+</html>
