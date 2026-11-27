@@ -1,0 +1,8 @@
+# Acesso liberado para buscadores e para leitura por IA (Google-Extended, GPTBot, ClaudeBot etc.)
+User-agent: *
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+Sitemap: https://softskills.flowfoco.com.br/sitemap.xml
