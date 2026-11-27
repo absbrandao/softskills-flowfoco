@@ -43,8 +43,9 @@ a{color:var(--teal)}
 /* cabeçalho */
 header{position:sticky;top:0;background:#1E2228e6;backdrop-filter:blur(12px);border-bottom:1px solid var(--card-line);z-index:3}
 nav{max-width:1080px;margin:auto;padding:12px 22px;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
-.wordmark{font-family:Anton,Impact,sans-serif;color:var(--title);font-size:1.35rem;letter-spacing:.06em;text-decoration:none;line-height:1}
-.wordmark span{color:var(--teal)}
+.wordmark{display:inline-flex;align-items:center;text-decoration:none;line-height:1}
+.wordmark img{display:block;height:28px;width:auto}
+footer .wordmark img{height:22px}
 nav .links a{color:var(--body);text-decoration:none;margin-left:18px;font-size:.88rem;font-weight:500}
 nav .links a:hover{color:var(--teal)}
 
@@ -147,7 +148,7 @@ footer a:hover{color:var(--teal)}
 </style>
 </head>
 <body>
-<header><nav aria-label="Principal"><a class="wordmark" href="#topo">FLOW <span>FOCO</span></a><div class="links"><a href="#universo">Explorar</a><a href="#cha">CHAVE</a><a href="#pratica">Praticar</a></div></nav></header>
+<header><nav aria-label="Principal"><a class="wordmark" href="#topo"><img src="logo-flow.png" alt="Flow Foco" width="121" height="28"></a><div class="links"><a href="#universo">Explorar</a><a href="#cha">CHAVE</a><a href="#pratica">Praticar</a></div></nav></header>
 <main>
 <section class="hero" id="topo">
   <span class="kicker">Uma conversa sobre competências</span>
@@ -223,7 +224,7 @@ footer a:hover{color:var(--teal)}
 </section>
 </main>
 <footer>
-  <a class="wordmark" href="#topo">FLOW <span>FOCO</span></a>
+  <a class="wordmark" href="#topo"><img src="logo-flow.png" alt="Flow Foco" width="95" height="22"></a>
   <span>Descomplicando Soft Skills · <a href="https://www.instagram.com/flow_foco/" target="_blank" rel="noopener">@flow_foco</a></span>
 </footer>
 <script>
